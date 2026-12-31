@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duo Apps</title>
+<meta name="claude:search" content="Pagina iniziale delle app Duo: presenta le due mascotte, i gatti Zenitsu e Mochi, e le quattro app Money Duo, Clean Duo, Meal Duo e Password Duo, con i collegamenti per aprirle. Tema chiaro color albicocca e tema scuro neutro. Homepage, landing page.">
+<meta name="description" content="Zenitsu e Mochi presentano le app Duo: spese, faccende, pasti e password da gestire in due o in famiglia. Gratuite e senza pubblicità.">
+<meta property="og:title" content="Duo Apps">
+<meta property="og:description" content="Zenitsu e Mochi presentano le app Duo: spese, faccende, pasti e password.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://duoapps.it/">
+<meta property="og:image" content="https://duoapps.it/img/og.png">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<script>try{const t=localStorage.getItem('duoapps:theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<style>
+@font-face{font-family:"Google Sans Flex";src:url(font.woff2) format("woff2");font-weight:1 1000;font-display:swap}
+:root{color-scheme:light dark;
+--bg:light-dark(#fff8f6,#131313);--ink:light-dark(#231914,#e2e2e2);--soft:light-dark(#564339,#c6c6c6);
+--card:light-dark(#feeae1,#1f1f1f);--line:light-dark(#897267,#919191);
+--hero:light-dark(#ffb68f,#1b1b1b);--heroink:light-dark(#331200,#f1f1f1);
+--primary:light-dark(#8d3d00,#ffb68f);--onprimary:light-dark(#fff,#542100)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Google Sans Flex",Roboto,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-variation-settings:"ROND" 100;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.6vw,60px);letter-spacing:-.02em}h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.01em}h3{font-size:26px}
+p{margin:0;max-width:62ch;text-wrap:pretty}img{display:block;max-width:100%;height:auto}
+.band{padding-inline:max(20px,calc((100% - 1160px)/2))}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 24px;border:1px solid transparent;border-radius:999px;background:var(--primary);color:var(--onprimary);font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer;transition:border-radius .2s}
+.btn:active{border-radius:14px}.btn.line{background:none;border-color:currentColor;color:inherit}
+.btn:hover{box-shadow:inset 0 0 0 99px rgb(128 128 128/.14)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+.hero{background:var(--hero);color:var(--heroink)}
+nav{display:flex;align-items:center;gap:4px;padding-block:14px}
+nav b{margin-right:auto;font-size:20px;font-variation-settings:"ROND" 100}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:99px;color:inherit;text-decoration:none;font-weight:500}nav a:hover{background:rgb(128 128 128/.18)}
+.stage{display:grid;grid-template-columns:1fr 1.05fr;gap:32px;align-items:center;padding-block:16px 56px}
+.stage .btn{margin-top:28px}
+.cats{position:relative;aspect-ratio:480/370;width:100%;max-width:540px;justify-self:center}
+.cats img{position:absolute;bottom:0;height:100%;width:auto}
+.cats .z{left:0}.cats .m{right:0;height:98%}
+
+.who{display:grid;grid-template-columns:1fr 1fr}
+.who article{padding:64px max(24px,calc((100vw - 1160px)/2)) 56px 48px;display:flex;flex-direction:column}
+.zen{background:#2a2a2a;color:#f1f1f1}.moc{background:#ffeadf;color:#331200}
+.who .zen{padding-inline:max(20px,calc((100vw - 1160px)/2)) 48px}
+.who p{margin:14px 0 28px;font-size:18px}
+.who ul{list-style:none;margin:auto 0 32px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.who li{display:flex;flex-direction:column;gap:12px;font-size:15px;line-height:1.35;text-align:center}
+.who li img{height:clamp(108px,12vw,164px);width:100%;object-fit:contain;padding:12px 8px;border-radius:28px;background:#ffb68f}.moc li img{background:#ffcdb0}
+.who button{align-self:start}
+
+.apps{padding-block:72px}
+.apps>p{margin:14px 0 36px;color:var(--soft);font-size:18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.app{background:var(--card);border-radius:28px;padding:28px;display:grid;grid-template-columns:136px 1fr;gap:20px 24px;align-items:center;grid-template-rows:auto 1fr auto}
+.app>img{width:136px;border-radius:30px}
+.app h3+p{margin-top:8px;line-height:1.45}
+.app ul{grid-column:1/-1;align-self:start;margin:0;padding-left:20px;color:var(--soft);font-size:16px}.app li+li{margin-top:6px}.app li::marker{color:var(--primary)}
+.go{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px}
+
+.end{background:var(--hero);color:var(--heroink);padding-block:56px 40px}
+.end .row{display:grid;grid-template-columns:240px 1fr 1fr;gap:28px 48px;align-items:center}
+.end h2{font-size:28px;margin-bottom:12px}.end .go{margin-top:18px}
+.end small{display:block;margin-top:40px;font-size:14px}
+@media(max-width:860px){
+.stage{grid-template-columns:1fr;gap:20px;padding-block:12px 32px}.cats{order:-1;max-width:min(400px,80vw);margin-block:-4px}
+.who{grid-template-columns:1fr}.who article,.who .zen{padding:44px 20px}
+.grid{grid-template-columns:1fr}.apps{padding-block:52px}
+.end .row{grid-template-columns:1fr}.end .row>img{width:200px}}
+@media(max-width:480px){.app{padding:20px;grid-template-columns:92px 1fr;gap:16px}.app>img{width:92px;border-radius:21px}.app h3{font-size:23px}.go .btn{flex:1 1 auto;padding-inline:14px;white-space:nowrap;font-size:15px}nav a{padding-inline:10px}.who ul{gap:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+<nav class="band"><b>Duo Apps</b><a href="#mascotte">Mascotte</a><a href="#app">App</a></nav>
+<div class="stage band">
+<div><h1>Zenitsu, Mochi e le loro app</h1>
+<a class="btn" href="#app">Scopri le app</a></div>
+<div class="cats"><img class="z" src="img/zenitsu.webp" width="342" height="480" alt="Zenitsu, gatto grigio antracite, seduto e sorridente"><img class="m" src="img/mochi.webp" width="352" height="480" alt="Mochi, gatto bianco a macchie arancioni, seduto e sorridente"></div>
+</div>
+</header>
+<main>
+<section class="who" id="mascotte" aria-label="Le mascotte">
+<article class="zen"><h2>Zenitsu</h2>
+<p>Gatto grigio antracite. Pensa agli orari, alle scadenze e alla spesa.</p>
+<ul><li><img src="img/zenitsu-calendar.webp" alt="">Tiene il calendario</li><li><img src="img/zenitsu-alarm.webp" alt="">Ricorda gli orari</li><li><img src="img/zenitsu-cart.webp" alt="">Spinge il carrello</li></ul>
+<button class="btn line" id="dark" type="button">Modalità Zenitsu (scura)</button></article>
+<article class="moc"><h2>Mochi</h2>
+<p>Gatto bianco a macchie arancioni. Pensa alla cucina, alle liste e ai sonnellini.</p>
+<ul><li><img src="img/mochi-chef.webp" alt="">Si mette ai fornelli</li><li><img src="img/mochi-list.webp" alt="">Scrive la lista</li><li><img src="img/mochi-sleep.webp" alt="">Poi si riposa</li></ul>
+<button class="btn line" id="light" type="button">Modalità Mochi (chiara)</button></article>
+</section>
+<section class="apps band" id="app"><h2>Le app</h2>
+<p>Si aprono dal browser e si installano sul telefono come una normale app.</p>
+<div class="grid">
+<article class="app"><img src="img/money.webp" width="320" height="320" alt=""><div><h3>Money Duo</h3><p>Le spese di coppia e di famiglia, con i conti sempre in ordine.</p></div>
+<ul><li>Entrate, uscite e trasferimenti tra conti</li><li>Spese divise in famiglia o in gruppo, con chi deve cosa a chi</li><li>Statistiche e riepiloghi mese per mese</li></ul>
+<div class="go"><a class="btn" href="https://money-duo.duoapps.it/">Apri Money Duo</a><a class="btn line" href="https://money-duo.duoapps.it/info.html" aria-label="Come funziona Money Duo">Come funziona</a></div></article>
+<article class="app"><img src="img/clean.webp" width="320" height="320" alt=""><div><h3>Clean Duo</h3><p>Le faccende di casa, con punti e stelle per chi le fa.</p></div>
+<ul><li>Faccende per stanza, con ripetizioni e promemoria</li><li>Classifica tra i membri della casa</li><li>Una notifica quando l’altra persona finisce qualcosa</li></ul>
+<div class="go"><a class="btn" href="https://clean-duo.duoapps.it/">Apri Clean Duo</a><a class="btn line" href="https://clean-duo.duoapps.it/info.html" aria-label="Come funziona Clean Duo">Come funziona</a></div></article>
+<article class="app"><img src="img/meal.webp" width="320" height="320" alt=""><div><h3>Meal Duo</h3><p>I pasti della settimana e la spesa che si calcola da sola.</p></div>
+<ul><li>Un piano per ogni persona, dal lunedì alla domenica</li><li>Lista della spesa ricavata dai piani</li><li>Dispensa e catalogo degli alimenti in comune</li></ul>
+<div class="go"><a class="btn" href="https://meal-duo.duoapps.it/">Apri Meal Duo</a><a class="btn line" href="https://meal-duo.duoapps.it/info.html" aria-label="Come funziona Meal Duo">Come funziona</a></div></article>
+<article class="app"><img src="img/password.webp" width="320" height="320" alt=""><div><h3>Password Duo</h3><p>Le password di famiglia, cifrate sul dispositivo.</p></div>
+<ul><li>Voci personali e voci comuni alla famiglia</li><li>Genera password robuste e segnala quelle deboli</li><li>Si sblocca anche con Face ID o impronta</li></ul>
+<div class="go"><a class="btn" href="https://password-duo.duoapps.it/">Apri Password Duo</a><a class="btn line" href="https://password-duo.duoapps.it/info.html" aria-label="Come funziona Password Duo">Come funziona</a></div></article>
+
+</div></section>
+</main>
+<footer class="end band">
+<div class="row"><img src="img/pair-celebrate.webp" width="480" height="435" alt="Zenitsu e Mochi festeggiano con le zampe alzate">
+<div><h2>Uguali in tutte</h2><p>Sono gratuite e senza pubblicità, funzionano anche senza rete e tengono i dati nel tuo Google Drive.</p></div>
+<div><h2>Create da Emilio Amici</h2><p>Un progetto personale, con l’aiuto di due gatti.</p>
+<div class="go"><a class="btn line" href="https://www.linkedin.com/in/emilioamici" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a><a class="btn line" href="https://github.com/emilioamici" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a></div></div></div>
+</footer>
+<script>
+for(const id of ['light','dark'])document.getElementById(id).addEventListener('click',()=>{document.documentElement.dataset.theme=id;try{localStorage.setItem('duoapps:theme',id)}catch{}});
+</script>
+</body>
+</html>
